@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Among Us Friends Hub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    background:linear-gradient(135deg,#6d28d9,#2563eb);
+    padding:60px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    opacity:.9;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:15px;
+    background:#111827;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#60a5fa;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.section{
+    padding:60px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:2rem;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#3b82f6;
+    color:white;
+    padding:10px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    margin-top:10px;
+}
+
+.btn:hover{
+    background:#2563eb;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:500px;
+    margin:auto;
+}
+
+input,textarea{
+    padding:12px;
+    border:none;
+    border-radius:10px;
+}
+
+button{
+    padding:12px;
+    border:none;
+    background:#3b82f6;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#2563eb;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+    margin-top:50px;
+}
+
+.online{
+    color:#22c55e;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🚀 Among Us Friends Hub</h1>
+    <p>Find Crewmates • Join Lobbies • Make Friends</p>
+</header>
+
+<nav>
+    <a href="#friends">Friends</a>
+    <a href="#lobbies">Lobbies</a>
+    <a href="#join">Join Us</a>
+</nav>
+
+<section class="section container" id="friends">
+    <h2 class="section-title">Top Friends</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="">
+            <h3>Red</h3>
+            <p>Status: <span class="online">Online</span></p>
+            <a href="#" class="btn">Add Friend</a>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="">
+            <h3>Blue</h3>
+            <p>Status: <span class="online">Online</span></p>
+            <a href="#" class="btn">Add Friend</a>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="">
+            <h3>Green</h3>
+            <p>Status: Offline</p>
+            <a href="#" class="btn">Add Friend</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="section container" id="lobbies">
+    <h2 class="section-title">Active Lobbies</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Lobby #1</h3>
+            <p>Map: Skeld</p>
+            <p>Players: 8/10</p>
+            <a href="#" class="btn">Join Lobby</a>
+        </div>
+
+        <div class="card">
+            <h3>Lobby #2</h3>
+            <p>Map: Airship</p>
+            <p>Players: 6/10</p>
+            <a href="#" class="btn">Join Lobby</a>
+        </div>
+
+        <div class="card">
+            <h3>Lobby #3</h3>
+            <p>Map: Polus</p>
+            <p>Players: 9/10</p>
+            <a href="#" class="btn">Join Lobby</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="section container" id="join">
+    <h2 class="section-title">Join Our Crew</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea rows="5" placeholder="Tell us about yourself"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Among Us Friends Hub | Made for Crewmates ❤️</p>
+</footer>
+
+</body>
+</html>
